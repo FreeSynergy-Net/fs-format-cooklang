@@ -1,0 +1,10 @@
+# Checklist: fs-format-cooklang
+
+Idea: format-cooklang = a format package for Cooklang recipes (check an existing Rust parser first; wrap it behind the format trait).
+
+These are the open items for this repo.
+
+- [ ] MV-7: format package for Cooklang recipes - waits for MV-0 (stock of parsers) and TP-3 (fs-module-recipe)
+- [ ] licence files like the sibling repos
+
+Prepared with the help of an AI assistant (Claude).
