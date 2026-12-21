@@ -8,3 +8,4 @@ These are the open items for this repo.
 - [ ] licence files like the sibling repos
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Cooklang format item MV-7 · Item MV-7 for the Cooklang format waits for the MV-1 and MV-3 items and F-1
